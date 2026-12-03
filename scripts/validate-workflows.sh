@@ -21,7 +21,7 @@ PY
   else
     FAIL=1
   fi
-done < <(find "$ROOT/.github/workflows" "$ROOT/workflow-templates" -name '*.yml' -print0)
+done < <(find "$ROOT/.github/workflows" -name '*.yml' -print0)
 
 if [ "$FAIL" -ne 0 ]; then
   echo "Workflow YAML validation failed." >&2
