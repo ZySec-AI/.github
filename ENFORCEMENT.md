@@ -49,7 +49,7 @@ nightly run happens there should be almost nothing left to find.
 in all of them, so an off-manifest label is deleted within seconds of being
 created rather than surviving until the next nightly reconcile.
 
-Worth remembering if this recurs: `workflow-sync.yml` will not distribute a new
+Worth remembering if this recurs: `workflow-sync.yml` (now in `ZySec-AI/platform-automation`) will not distribute a new
 wrapper. It only refreshes files that **already exist** in a repo. Adding a
 workflow to repos that lack it is always a separate, deliberate rollout.
 

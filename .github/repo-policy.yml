@@ -1,6 +1,6 @@
 # =============================================================================
 # Org-Wide Repo Policy — Single Source of Truth
-# Consumed by: workflow-sync.yml, new-repo-bootstrap.yml, drift-audit.yml
+# Consumed by: new-repo-bootstrap.yml, drift-audit.yml (workflow-sync.yml now lives in ZySec-AI/platform-automation)
 # =============================================================================
 version: 1
 

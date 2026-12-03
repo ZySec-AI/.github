@@ -160,12 +160,7 @@ gh api -X PUT /orgs/ZySec-AI/rulesets/<id> --input /tmp/rs.json
 
 ## Branch flow validator
 
-The reusable workflow template `workflow-templates/branch-flow-check.yml` is available in every repo's "Add workflow" picker. It validates:
-
-- Branch name matches Conventional Commits pattern (`feat/x`, `fix/y`, `hotfix/z`, etc.)
-- Merge flow follows `<type>/* → develop → stage → release` (with `hotfix/*` → release shortcut)
-
-Add it to any repo via the GitHub UI (Actions → New workflow → search "branch flow") or copy the file directly.
+The caller template for this check now lives in the private `ZySec-AI/platform-automation` repo (`workflow-templates/`), which is no longer shown in the "Add workflow" picker. Add it to a repo by copying the file or through `workflow-sync` in that repo.
 
 ---
 
