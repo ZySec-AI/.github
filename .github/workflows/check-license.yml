@@ -1,0 +1,15 @@
+name: License Compatibility Check
+
+on:
+  pull_request:
+    branches: [stage, release]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  check-license:
+    uses: ZySec-AI/platform-automation/.github/workflows/_reusable-check-license.yml@develop
+    secrets: inherit
