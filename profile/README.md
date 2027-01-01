@@ -6,7 +6,6 @@ ZySec AI is a sovereign AI and security company in Abu Dhabi, UAE. We help gover
 
 ## Open source
 
-- [Project ZySec](https://github.com/ZySec-AI/project-zysec): an AI assistant for security teams, built on our open security model.
 - [Data4AI](https://github.com/ZySec-AI/data4ai): creates training datasets for language models from documents, descriptions or videos.
 - [Codebase](https://github.com/ZySec-AI/codebase-ai): gives AI coding tools a compact view of your project.
 - [OpenCopilot](https://github.com/ZySec-AI/open-copilot): a self-hosted assistant with chat, document search and a knowledge graph.
